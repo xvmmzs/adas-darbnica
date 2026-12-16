@@ -1,0 +1,19 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap');
+body { font-family: 'Montserrat', sans-serif; color: #51463e; background: #fffdf9; font-size: 1rem; }
+header, footer { background: #302019; color: #fff5e8; }
+.navbar-brand { color: #efb781; font-size: 1.65rem; font-weight: 600; }
+.navbar-brand:hover, .navbar-brand:focus { color: #fff; }
+.navbar .nav-link { color: #f2e4d7; }
+.navbar .nav-link.active { color: #efb781; }
+a { color: #965024; text-decoration: none; }
+a:hover, a:focus { text-decoration: underline; }
+h1, h2 { font-size: 1.65rem; font-weight: 500; color: #302019; }
+h3 { font-size: 1.2rem; font-weight: 600; }
+.side-heading { font-size: 1rem; font-weight: 600; }
+.intro-image { width: 100%; }
+.product-image { aspect-ratio: 1 / 1; object-fit: cover; }
+main section:first-child p { text-indent: 1em; margin-bottom: .65rem; }
+.footer-heading { color: #fff5e8; font-size: 1.15rem; }
+.social { display: inline-flex; align-items: center; justify-content: center; width: 2.5rem; height: 2.5rem; border-radius: 50%; background: #fff5e8; color: #704020; font-size: 1.3rem; font-weight: 700; }
+@media (min-width: 576px) { .intro-image { width: 40%; } }
+@media (max-width: 991.98px) { .product-image { aspect-ratio: 3.5 / 1; } }
